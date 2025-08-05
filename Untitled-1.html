@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+        
+            background-color: mediumorchid;
+        }
+        .container{
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           height: 800px;
+
+        }
+        .app{
+            background-color: aliceblue;
+            width: 320px;
+        }
+        h1{
+            font-family: cursive;
+            color: mediumpurple;
+            
+        }
+        .inp{
+            display: flex;
+            gap:10px
+        }
+        .sub{
+            background-color: blue;
+            color: white;
+            border: 1px;
+            cursor: pointer;
+        }
+        .edit{
+            background-color: lightseagreen;
+            color: white;
+            border: 1px;
+            width: 35px;
+            height: 35px;
+            cursor: pointer;
+        }
+        .del{
+            background-color: red;
+            color: white;
+            border: 1px;
+            height: 35px;
+            cursor:pointer;
+        }
+        ul{
+            list-style-type: none;
+            align-items: center;
+        }
+        li{
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        
+    </style>
+    <div class="container">
+        <div class="app">
+            <h1>To Do App</h1>
+            <div class="inp">
+                <input type="text" class="inp1" placeholder="Add Todo">
+                <input type="submit" class="sub" value="Add">
+            </div>
+        
+        <ul>
+            <li>
+                <span>Bring vegetables</span>
+                <button class="edit">Edit</button>
+                <button class="del">Delete</button>
+            </li>
+            <li>
+                <span>Feed cat</span>
+                <button class="edit">Edit</button>
+                <button class="del">Delete</button>
+            </li>
+        </ul>
+    </div>
+    </div>
+</body>
+</html>
